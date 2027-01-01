@@ -19,7 +19,7 @@ Classify camera trap photos from Taï National Park, Côte d'Ivoire, for the Dri
 - Do not upload competition data to Kaggle until I confirm that DrivenData allows it.
 
 ## Build phases
-Finish each phase before starting the next. Current phase: 1 (environment done, PyTorch 2.16.0 CPU; next: download the data, then the data check script). Update this line as we go.
+Finish each phase before starting the next. Current phase: 1 (environment done, PyTorch 2.16.0 CPU; data downloaded and extracted; next: the data check script). Update this line as we go.
 
 1. Set up: download the data, create the environment, write a data check script (I write this one).
 2. Explore: images per class, images per site, classes by site, sample photos, burst duplicates. End with five findings.

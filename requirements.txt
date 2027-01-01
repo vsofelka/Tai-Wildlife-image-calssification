@@ -1,0 +1,24 @@
+# Python 3.12. Install into the `wildlife` environment:
+#   conda activate wildlife
+#   python -m pip install -r requirements.txt
+#
+# Only packages we use directly are listed; pip installs their dependencies.
+# On Windows this installs the CPU build of PyTorch.
+# On Kaggle, keep the preinstalled GPU build of torch and torchvision.
+
+# Deep learning
+torch==2.16.0
+torchvision==0.29.2
+
+# Data and images
+numpy==2.6.0
+pandas==3.1.2
+pillow==13.0.0
+
+# Validation splits and metrics
+scikit-learn==1.10.0
+
+# Charts, notebooks and progress bars
+matplotlib==3.11.2
+jupyter==1.1.1
+tqdm==4.70.2
